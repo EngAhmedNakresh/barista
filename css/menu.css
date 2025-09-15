@@ -1,0 +1,308 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+html{
+    scroll-behavior: smooth;
+}
+/* header styling  */
+header{
+    display: flex;
+    justify-content: center;
+}
+nav{
+    width: 70%;
+    display: flex;
+    justify-content: space-between;
+    background-color: rgba(0, 0, 0, 0.465);
+    color: white;
+    border-radius: 20px;
+    margin-top: 20px;
+    padding: 15px;
+    height: 80px;
+    position: fixed;
+    z-index: 5;
+}
+.img-content img{
+    width: 50px;
+    height: 50px;
+}
+.Basic{
+    display: flex;
+    padding-top: 12px;
+}
+.Basic .menu-link{
+    color: #c48f55;
+}
+.links ul li a{
+    text-decoration: none;
+    color: white;
+    margin: 15px;
+    font-size: 20px;
+    transition: 1.1s;
+}
+.links ul li a:hover{
+    color: #c48f55;
+}
+.links ul li{
+    list-style: none;
+}
+.links ul {
+    display: flex;
+    justify-content: space-between;
+}
+.img-content a{
+    text-decoration: none;
+    color: white;
+    font-weight: 900;
+    font-size: 30px;
+    margin-top: 7px;
+}
+.links ul li i{
+    color: white;
+}
+.links .non-basic{
+    border-radius: 25px;
+    border: 2px solid white;
+    padding: 5px;
+}
+.img-content {
+    display: flex;
+}
+.imge{
+    margin-right: 5px;
+}
+
+
+
+
+
+.menu{
+    background-image: url(../images/young-female-barista-wear-face-mask-serving-take-away-hot-coffee-paper-cup-consumer-cafe.jpg);
+    background-size: 100% 100%;
+    background-attachment: fixed;
+}
+.title-menu{
+    text-align: center;
+    padding-top: 120px;
+    margin-bottom: 30px;
+    color: white;
+}
+.title-menu h1{
+    font-weight: 700;
+    font-size: 50px;
+    font-family: 'Times New Roman', Times, serif;
+}
+.title-menu p{
+    font-size: 18px;
+    color: rgba(255, 255, 255, 0.664);
+}
+.lunch-title{
+    display: flex;
+    justify-content: space-between;
+    color: white;
+    margin-bottom: 8px;
+}
+.lunch-title h2{
+    font-weight: bold;
+    font-size: 32px;
+}
+.lunch-title p{
+    color: rgba(255, 255, 255, 0.664) ;
+}
+.lunch-title span{
+    margin-top: 13px;
+    color: rgba(255, 255, 255, 0.664) ;
+}
+.lunch{
+    width: 80%;
+    padding: 8px 60px;
+    margin: auto;
+    border-radius: 20px;
+}
+.card{
+    background-color: rgba(0, 0, 0, 0.598);
+    padding: 27px 25px;
+    color: white;
+    border-radius: 25px;
+    box-shadow: 0 0 20px #9e5719 ;
+    height: 150px;
+    margin-bottom: 15px;
+    transition: .6s;
+}
+.card:hover{
+    transform: scale(1.04);
+}
+.title-card{
+    display: flex;
+    justify-content: space-between;
+}
+.title-card span:hover{
+    box-shadow: 0 0 30px #9e5719;
+    transform: scale(1.03);
+}
+.chips{
+    margin: 12px 0px ;
+    color: white;
+}
+.chip-spicy{
+    margin-top: 35px;
+    padding: 5px 10px;
+    border-radius: 15px;
+    color: #9e5719;
+}
+.title-card .price{
+    border-radius: 10px;
+    font-weight: bolder;
+    background-color: #9e5719;
+    padding: 10px 18px;
+}
+
+
+
+
+.double-cards{
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    margin-top: 40px;
+    width: 100%;
+}
+.right-card{
+    margin: 10px 15px 10px 0px;
+    width: 50%;
+}
+.left-card{
+    width: 50%;
+}
+
+
+
+
+
+.footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background:linear-gradient(180deg, #b4641f, #dd802f );
+    color: white;
+    font-weight: 100;
+    padding: 60px 30px;
+}
+.one-footer{
+    width: 25%;
+}
+.one-footer .top{
+    margin-bottom: 15px;
+}
+.one-footer .mix-icon{
+    font-weight: 700;
+}
+.icones{
+    margin:25px 0px;
+}
+.icones a{
+    text-decoration: none;
+    color: white;
+    margin: 12px;
+}
+.two-footer{
+    margin-right: 35px;
+}
+.two-footer p{
+    font-weight: 100;
+    color: rgba(255, 255, 255, 0.675);
+}
+.two-footer p span{
+    font-weight: 800;
+    color: white;
+}
+.top-2{
+    margin: 0px 0px 10px 0px;
+}
+.two-top{
+    margin: 5px 0px;
+}
+.top-3{
+    margin-bottom: 10px;
+}
+.three-footer p{
+    margin: 5px 0px;
+}
+
+
+
+
+.fixed-button{
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    border-radius: 10px;
+    border: none;
+}
+.fixed-button button{
+    background-color: #b4641f;
+    border-radius: 10px;
+    color: white;
+    padding: 10px 25px;
+    border: none;
+    z-index: 8;
+}
+.fixed-button button:hover{
+    background-color: white;
+    color: #dd802f;
+}
+
+
+@media screen and (max-width:1200px) {
+    nav{
+        display: block;   
+    }
+    .Basic{
+        opacity: 0;
+    }
+    .non-basic{
+        opacity: 0;
+    }
+
+}
+
+@media screen and (max-width:1000px) {
+    .lunch {
+        width: 100%;
+    }
+    .double-cards{
+        display: block;
+    }
+    .right-card{
+        width: 100%;
+    }
+    .left-card{
+        width: 100%;
+    }
+    .footer{
+        display: block;
+    }
+    .one-footer{
+        margin: auto;
+        width: 100%;
+    }
+    .two-footer{
+        margin:35px auto;
+        width: 100%;
+    }
+}
+
+@media screen and (max-width:550px) {
+    .card{
+        height: fit-content;
+    }
+    .lunch-title{
+        display: block;
+    }
+    nav{
+        width:300px;
+    }
+}

@@ -1,0 +1,294 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+html{
+    scroll-behavior: smooth;
+}
+/* header styling  */
+header{
+    display: flex;
+    justify-content: center;
+    height: 100vh;
+    background-size: 100% 100%;
+    background-image: url(../images/young-female-barista-wear-face-mask-serving-take-away-hot-coffee-paper-cup-consumer-cafe.jpg);
+}
+nav{
+    width: 70%;
+    display: flex;
+    justify-content: space-between;
+    background-color: rgba(0, 0, 0, 0.465);
+    color: white;
+    border-radius: 20px;
+    margin-top: 20px;
+    padding: 15px;
+    height: 80px;
+    position: fixed;
+    z-index: 5;
+}
+.img-content img{
+    width: 50px;
+    height: 50px;
+}
+.Basic{
+    display: flex;
+    padding-top: 12px;
+}
+.links ul li a{
+    text-decoration: none;
+    color: white;
+    margin: 15px;
+    font-size: 20px;
+}
+.links ul li{
+    list-style: none;
+}
+.links ul {
+    display: flex;
+    justify-content: space-between;
+}
+.img-content a{
+    text-decoration: none;
+    color: white;
+    font-weight: 900;
+    font-size: 30px;
+    margin-top: 7px;
+}
+.links ul li i{
+    color: white;
+}
+.links .non-basic{
+    border-radius: 25px;
+    border: 2px solid #c48f55;
+    padding: 5px;
+}
+.links .non-basic a{
+    color: #c48f55;
+}
+.img-content {
+    display: flex;
+}
+.imge{
+    margin-right: 5px;
+}
+
+
+
+
+
+
+.all-box{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    margin-top: 100px;
+}
+.box-conect{
+    display: flex;
+    justify-content: space-between;
+    border-radius: 30px;
+}
+img{
+    width: 45%;
+    height: 650px;
+    border-top-right-radius: 30px;
+    border-bottom-right-radius: 30px;
+
+}
+.title-book{
+    color: white;
+    text-align: center;
+    margin-top: 70px;
+}
+.title-book h2{
+    font-weight: 500;
+    font-size: 45px;
+}
+.form{
+    padding: 30px;
+}
+#two{
+    padding: 30px 30px;
+}
+form .free-input{
+    width: 96%;
+    border-radius: 5px;
+    padding: 15px 25px;
+}
+form .double{
+    display: flex;
+    width: 100%;
+    color: white;
+}
+form .double input{
+    width: 50%;
+    padding: 16px 25px;
+    border-radius: 10px;
+}
+form input{
+    background-color: transparent;
+    border: .7px solid rgba(255, 255, 255, 0.467);
+    color: white;
+    margin: 10px;
+    transition: 1s;
+}
+form input:hover{
+    background-color: #c6731b;
+}
+.bookatable{
+    background-color: rgba(0, 0, 0, 0.606);
+    margin: 0px;
+    width: 55%;
+    border-top-left-radius: 27px;
+    border-bottom-left-radius: 27px;
+}
+form .btn{
+    display: flex;
+    justify-content: center;
+    margin-top:15px;
+}
+form button{
+    background-color: #c6731b;
+    color: white;
+    border-radius: 30px;
+    padding: 15px 60px;
+    border: none;
+    transition: 1s;
+    font-weight: bold;
+}
+form button:hover{
+    background-color: white;
+    color: #c6731b;
+}
+
+
+
+
+
+
+
+
+.footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background:linear-gradient(0deg, #b4641f, #dd802f );
+    color: white;
+    font-weight: 100;
+    padding: 60px 30px;
+}
+.one-footer{
+    width: 25%;
+}
+.one-footer .top{
+    margin-bottom: 15px;
+}
+.one-footer .mix-icon{
+    font-weight: 700;
+}
+.icones{
+    margin:25px 0px;
+}
+.icones a{
+    text-decoration: none;
+    color: white;
+    margin: 12px;
+}
+.two-footer{
+    margin-right: 35px;
+}
+.two-footer p{
+    font-weight: 100;
+    color: rgba(255, 255, 255, 0.675);
+}
+.two-footer p span{
+    font-weight: 800;
+    color: white;
+}
+.top-2{
+    margin: 0px 0px 10px 0px;
+}
+.two-top{
+    margin: 5px 0px;
+}
+.top-3{
+    margin-bottom: 10px;
+}
+.three-footer p{
+    margin: 5px 0px;
+}
+
+
+
+
+.fixed-button{
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    border-radius: 10px;
+    border: none;
+}
+.fixed-button button{
+    background-color: #b4641f;
+    border-radius: 10px;
+    color: white;
+    padding: 10px 25px;
+    border: none;
+    z-index: 8;
+}
+.fixed-button button:hover{
+    background-color: white;
+    color: #dd802f;
+}
+
+
+@media screen and (max-width:1200px) {
+    nav{
+        display: block;   
+    }
+    .Basic{
+        opacity: 0;
+    }
+    .non-basic{
+        opacity: 0;
+    }
+
+}
+
+@media screen and (max-width:900px) {
+    img{
+        width: 20%;
+    }
+    .bookatable{
+        width: 80%;
+    }
+    .footer{
+        display: block;
+    }
+    .one-footer{
+        margin: auto;
+        width: 100%;
+    }
+    .two-footer{
+        margin:35px auto;
+        width: 100%;
+    }
+}
+
+
+@media screen and (max-width:550px) {
+    nav{
+        width:300px;
+    }
+    img{
+        display: none;
+    }
+    .bookatable{
+        /* width: 100%; */
+        margin: auto;
+        border-radius: 30px;
+    }
+}

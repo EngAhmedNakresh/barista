@@ -1,0 +1,86 @@
+
+
+.all-box{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    margin-top: 100px;
+}
+.box-conect{
+    display: flex;
+    justify-content: space-between;
+    border-radius: 30px;
+}
+img{
+    width: 45%;
+    height: 650px;
+    border-top-right-radius: 30px;
+    border-bottom-right-radius: 30px;
+
+}
+.title-book{
+    color: white;
+    text-align: center;
+    margin-top: 70px;
+}
+.title-book h2{
+    font-weight: 500;
+    font-size: 45px;
+}
+.form{
+    padding: 30px;
+}
+#two{
+    padding: 30px 30px;
+}
+form .free-input{
+    width: 96%;
+    border-radius: 5px;
+    padding: 15px 25px;
+}
+form .double{
+    display: flex;
+    width: 100%;
+    color: white;
+}
+form .double input{
+    width: 50%;
+    padding: 16px 25px;
+    border-radius: 10px;
+}
+form input{
+    background-color: transparent;
+    border: .7px solid rgba(255, 255, 255, 0.467);
+    color: white;
+    margin: 10px;
+    transition: 1s;
+}
+form input:hover{
+    background-color: #c6731b;
+}
+.bookatable{
+    background-color: rgba(0, 0, 0, 0.606);
+    margin: 0px;
+    width: 55%;
+    border-top-left-radius: 27px;
+    border-bottom-left-radius: 27px;
+}
+form .btn{
+    display: flex;
+    justify-content: center;
+    margin-top:15px;
+}
+form button{
+    background-color: #c6731b;
+    color: white;
+    border-radius: 30px;
+    padding: 15px 60px;
+    border: none;
+    transition: 1s;
+    font-weight: bold;
+}
+form button:hover{
+    background-color: white;
+    color: #c6731b;
+}
